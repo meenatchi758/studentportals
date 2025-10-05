@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<!-- Hero Section -->
+<div class="text-center mt-5 mb-5">
+  <h1 class="display-5 fw-bold text-primary">Welcome to Student Admission Portal</h1>
+  <p class="lead mt-3 mb-4">Apply online, get approved, and start your academic journey with ease!</p>
+  <a href="/register" class="btn btn-primary btn-lg shadow">Apply Now</a>
+ 
+</div>
+
+<!-- About Section -->
+<div class="card shadow-sm p-4 mb-5 bg-white rounded">
+  <h3 class="text-center text-primary mb-3">About Our Portal</h3>
+  <p class="text-center text-muted mx-auto" style="max-width: 700px;">
+    The Student Admission Portal is designed to simplify the admission process for both applicants and administrators.
+    Students can register online, track their application status, and receive instant email notifications upon approval.
+    Admins can easily review, approve, or reject applications in one centralized dashboard.
+  </p>
+</div>
+
+<!-- Steps Section -->
+<section class="mt-5 mb-5">
+  <h3 class="text-center text-primary mb-4 fw-semibold">How It Works</h3>
+  <div class="row text-center g-4">
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm h-100 p-4">
+        <div class="display-6 text-primary mb-3">1️⃣</div>
+        <h5 class="fw-bold">Register Online</h5>
+        <p class="text-muted">Fill in your details and submit the application form through our secure portal.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm h-100 p-4">
+        <div class="display-6 text-primary mb-3">2️⃣</div>
+        <h5 class="fw-bold">Admin Review</h5>
+        <p class="text-muted">Our admission officers review your submission and verify your eligibility.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm h-100 p-4">
+        <div class="display-6 text-primary mb-3">3️⃣</div>
+        <h5 class="fw-bold">Get Notified</h5>
+        <p class="text-muted">Receive an email or SMS once your admission status is updated by the admin.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section text-center mt-5 mb-3">
+  <h3 class="text-primary fw-semibold mb-3">Need Help?</h3>
+  <p class="text-muted mb-3">For any admission-related queries, reach out to our support team.</p>
+  <p class="fw-bold mb-1"><i class="bi bi-envelope-fill text-primary"></i> admissions@college.edu</p>
+  <p class="fw-bold"><i class="bi bi-telephone-fill text-primary"></i> +91 98765 43210</p>
+</section>
+
+{% endblock %}
+

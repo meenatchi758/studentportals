@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h3 class="text-primary fw-bold">Admin Dashboard</h3>
+  <a href="/logout" class="btn btn-outline-danger">Logout</a>
+</div>
+
+<div class="table-responsive card shadow">
+  <table class="table table-hover align-middle mb-0">
+    <thead class="table-primary text-center">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Course</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for s in students %}
+      <tr class="text-center">
+        <td>{{ s[0] }}</td>
+        <td>{{ s[1] }}</td>
+        <td>{{ s[2] }}</td>
+        <td>{{ s[3] }}</td>
+        <td>{{ s[4] }}</td>
+        <td>
+          <span class="badge bg-{{ 'success' if s[5]=='Approved' else ('warning' if s[5]=='Pending' else 'danger') }}">
+            {{ s[5] }}
+          </span>
+        </td>
+        <td>
+          {% if s[5] == 'Pending' %}
+            <a href="/approve/{{s[0]}}" class="btn btn-success btn-sm">Approve</a>
+            <a href="/reject/{{s[0]}}" class="btn btn-warning btn-sm">Reject</a>
+          {% else %}
+            <span class="text-muted">No Action</span>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

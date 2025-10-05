@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow p-4 mx-auto" style="max-width:500px;">
+  <h3 class="text-center mb-4 text-primary">Student Registration</h3>
+  <form method="POST">
+    <div class="form-floating mb-3">
+      <input type="text" class="form-control" name="name" id="name" placeholder="Name" required>
+      <label for="name">Full Name</label>
+    </div>
+    <div class="form-floating mb-3">
+      <input type="email" class="form-control" name="email" id="email" placeholder="Email" required>
+      <label for="email">Email</label>
+    </div>
+    <div class="form-floating mb-3">
+      <input type="text" class="form-control" name="phone" id="phone" placeholder="Phone" required>
+      <label for="phone">Phone</label>
+    </div>
+    <div class="form-floating mb-4">
+      <input type="text" class="form-control" name="course" id="course" placeholder="Course" required>
+      <label for="course">Course Applying For</label>
+    </div>
+    <button type="submit" class="btn btn-primary w-100 py-2 shadow-sm">Submit Application</button>
+  </form>
+</div>
+{% endblock %}
